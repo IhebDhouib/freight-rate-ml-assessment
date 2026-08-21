@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Assessment data: keep proprietary/raw challenge data out of GitHub.
+data/*.csv
+data/*.parquet
+!data/README.md
+
+# Trained artifacts and generated outputs
+models/*.joblib
+outputs/*.csv
+outputs/*.json
+reports/assets/*.png
+
+# Keep folder placeholders
+!models/.gitkeep
+!outputs/.gitkeep
+!reports/assets/.gitkeep
